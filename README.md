@@ -4,7 +4,7 @@
 **https://megakino.live**
 
 ## 🌐 Aktuelle Domain
-**[megakino25.com](https://megakino25.com)**
+**[megakino30.com](https://megakino25.com)**
 
 ### ℹ️ Details
 - Aktualisiert: `2026-11-30T07:47:12.457996Z`
