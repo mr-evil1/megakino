@@ -7,5 +7,5 @@
 **[megakino33.com](https://megakino33.com)**
 
 ### ℹ️ Details
-- Aktualisiert: `2026-12-26T17:35:56.954733Z`
+- Aktualisiert: `2026-12-27T05:22:51.274210Z`
 - [Workflow](https://github.com/mr-evil1/megakino/actions/workflows/get-megakino-url.yml)
