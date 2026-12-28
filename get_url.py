@@ -11,8 +11,8 @@ import sys
 # ==========================================================
 # KONFIGURATION
 # ==========================================================
-STARTER_URL = "https://megakino.live"
-STARTER_HOST = "megakino.live"
+STARTER_URL = "https://megakino34.com/"
+STARTER_HOST = "megakino34.com/"
 WORKFLOW_URL = "https://github.com/mr-evil1/megakino/actions/workflows/get-megakino-url.yml"
 
 # Blacklist: Diese Hosts gelten NICHT als Ziel
